@@ -153,7 +153,7 @@ $test-collaboration $ai-regression-testing $verification-loop
 4. 当前源码中的 WORKERS、WAITING、ADMISSION_WAIT、CHECK_BUDGET 等值是基线定位，执行时必须读取当前代码，不得把历史数值硬编码成永恒合同。
 5. 客户端超时不代表底层工作已立即停止；取消后仍运行的任务不得提前释放 worker permit 或隐瞒资源占用。
 6. 资源耗尽必须有界拒绝，不能无限排队或通过跳过扫描伪装成功。
-7. TLS、监听地址、凭据权限、日志脱敏和生产部署加固必须分别验收；CI 本地通过不等于生产环境配置正确。
+7. TLS、监听地址、凭据权限、日志脱敏和生产部署加固必须分别验收；CI 本地通过不等于生产环境配置正确。\n8. 容量证据必须绑定依赖锁定：当前 Cargo.toml/Cargo.lock 曾固定 aho-corasick 1.1.5，而 docs/verification/release-manifest.json 的历史 G5 容量证据绑定 1.1.3 候选。除非有同一 1.1.5 候选的新容量证据，不得把历史 G5 PASS 继承为 1.1.5 容量 PASS。每次执行先重新核对当前依赖版本和 manifest。
 
 **A · 新增功能 · contract-first + security-review + tdd-workflow + benchmark-optimization-loop**
 
