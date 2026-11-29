@@ -361,7 +361,7 @@ $test-collaboration $ai-regression-testing $verification-loop
 **A · 新增功能 · data-provenance + security-review + contract-first + test-collaboration**
 
 ~~~text
-$data-provenance $security-review $contract-first $test-collaboration
+$contract-first $security-review $contract-first $test-collaboration
 
 业务场景：imboy-textguard 词库来源、质量与审核发布治理。本次需求：[填写新增词库、来源、类别、去重/构建能力或发布流程]。
 
